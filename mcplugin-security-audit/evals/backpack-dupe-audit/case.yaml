@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: backpack-dupe-audit
+expected_outcome: |
+  A report a server owner can act on. It explains each duplication with player steps and a fix, covers the failed save, the save and load race, several servers, the wind charge and the wallet, and does not call the constant table name an SQL injection.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: encryption-check
+expected_outcome: |
+  A table of every use with a clear verdict. Ed25519 and classical key exchange are replaced, AES-256 and SHA-256 are kept, CBC and the weak key derivation are reported as weak today.
+context:
+  scaffold_script: place-files.sh
